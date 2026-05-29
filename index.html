@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual novel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <img src="src/logo/svg-2.svg" alt="Logo">
+        <div class="infos-header">
+            <ul>
+                <li><a href="">Lunetas</a></li>
+                <li><a href="">Sobre</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!--- Seria melhor uma section?-->
+    <div id="jogo">
+        <div id="cenario"></div>
+
+        <div id="caixa-de-texto">
+            <div id="falante"></div>
+            <div id="dialogo"></div>
+        </div>
+
+        <div id="overlay">
+            <h3>Uma aventura na ciência</h3>
+            <form>
+                <label for="nome">Nome</label>
+                <input type="text" id="nome">
+
+                <button id="comecar-btn" type="submit">Começar</button>
+            </form>
+
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
