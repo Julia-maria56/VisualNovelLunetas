@@ -87,11 +87,12 @@ function finalizarJogo() {
     reiniciarBotaoElemento.addEventListener("click", function () {
      
         overlayElemento.innerHTML = `
-         <h3>Uma aventura na ciência</h3>
+          <img src="src/logo/svg-2.svg" alt="">
             <form>
-                <label for="nome">Nome</label>
+                <label id="overlay_nome" for="nome">Digite o seu nome:</label>
                 <input type="text" id="nome">
-                <button id="recomecar-btn" type="submit">Começar</button>
+
+                <button id="comecar-btn" type="submit">JOGAR</button>
             </form>
      `;
         const recomecarBotaoElemento = document.getElementById('recomecar-btn');

@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Sora:wght@100..800&display=swap');
+
+
 * {
     margin: 0;
     padding: 0;
@@ -8,16 +11,17 @@
 body {
     width: 100vw;
     height: 100vh;
-    background-color: wheat;
+    background-color: #837bb7;
     display: flex;
     flex-direction: column;
+    font-family: "Nunito";
 
 }
 
 header {
     padding: 0 100px 0 100px;
     width: 100%;
-    background-color: red;
+    background-color: #342d59;
     height: 10%;
     display: flex;
     align-items: center;
@@ -41,16 +45,16 @@ header img {
 
 .infos-header ul li a {
     cursor: pointer;
-    color: black;
+    color: white;
     text-decoration: none;
 }
 
 
 #jogo {
     position: relative;
-    background: white;
-    width: 60%;
-    height: 60%;
+    background: #fef5e6;
+    width: 70%;
+    height: 75%;
     margin: auto;
     display: flex;
     justify-content: center;
@@ -71,20 +75,21 @@ header img {
     bottom: 0;
     left: 0;
     right: 0;
-    background: blue;
+    background: #fef5e6;
     height: 25%;
     backdrop-filter: blur(12px);
     padding: 1.4% 3.5% 1.4% 3.5%;
     display: none;
-
     flex-direction: column;
     justify-content: center;
     gap: 0.4em;
 }
 
 #falante {
-    color: red;
+    color: black;
     font-size: clamp(0.75rem, 1.8vw, 1.05rem);
+    font-family: "Sora";
+    font-weight: bolder;
     letter-spacing: 0.06em;
     min-height: 1.3em;
 }
@@ -100,17 +105,57 @@ header img {
     position: relative;
     display: flex;
     flex-direction: column;
-    align-items: center;
+     align-items: center;
     justify-content: center;
+}
+
+#overlay img{
+    width: 50px;
+    height: 50px;
 }
 
 #overlay form {
     display: flex;
     flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
+
+#overlay_nome{
+    padding-bottom: 10px;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+#overlay form input{
+    background-color: #342d59;
+    border:none;
+    width: 350px;
+    height: 65px;
+    border-radius: 30px;
+    color: white;
+    padding-left:30px;
+    font-size: 20px;
+    font-family: "Sora";
+    font-weight: 500;
+}
+
 
 #overlay form button {
     cursor: pointer;
     background-color: red;
-    margin-top: 100px;
+    margin-top: 50px;
+    background-color: #837bb7;
+    border: none;
+    font-size: 24px;
+    font-weight: bolder;
+    font-family: "Sora";
+    color: white;
+    padding: 20px 30px;
+    border-radius: 60px;
 }
+
+/* #overlay form button:hover{
+    width:75%;
+    height:75%;
+} */
